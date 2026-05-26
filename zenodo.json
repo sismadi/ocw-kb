@@ -1,0 +1,83 @@
+{
+  "title": "OCW-KB: Open Courseware for Wireless & Mobile Computing",
+  "description": "A zero-dependency, no-build-step, JSON-driven micro-framework deployed as open courseware for the Komputasi Bergerak (Wireless & Mobile Computing) course at Universitas IPWIJA, Jakarta. The platform transforms declarative JavaScript objects into rendered components — hero sections, feature cards, quiz engines, certificate verifiers, and 16-module structured learning content — without any external libraries or build toolchains.\n\nThe course covers the full mobile computing stack in a project-driven approach: wireless vs mobile computing fundamentals, handover & location management, IEEE wireless standards (WPAN/WLAN/WMAN/WWAN), Android OS architecture & process hierarchy (LMK, IPC, Intents), Native vs Hybrid vs PWA development strategies, Progressive Web App (Service Worker, Cache-First strategy, manifest.json, Lighthouse PWA ≥ 80), mobile database & Offline-First architecture (SQLite, IndexedDB, Sync Queue, conflict resolution), and Mobile UX design principles (Thumb Zone, Touch Target 44px, Skeleton Screen, Bottom Navigation). The final project challenges students to build a fully functional installable PWA called Smart Mobile Task & Sync.\n\nThe framework lineage traces from Ktupad (2019, PHP/MVC) → BayamJS (2023, JS/MVC) → DonatJS (2024–2026, JSON-driven CSR). Lighthouse audit metrics: Performance 98, Accessibility 92, Best Practices 100, SEO 90.\n\nHKI Copyright registration: EC00202414144. Patent application: S00202503129 (DJKI Indonesia).",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "publication_date": "2026-05-26",
+  "version": "1.0.0",
+  "language": "id",
+  "defined_type": "software",
+  "creators": [
+    {
+      "name": "Sismadi, Wawan",
+      "first_name": "Wawan",
+      "last_name": "Sismadi",
+      "institution": "Universitas IPWIJA / PT Sismadi Langit Solusi",
+      "orcid_id": "0009-0007-2685-5663"
+    }
+  ],
+  "categories": [
+    "Computer Science",
+    "Software Engineering",
+    "Mobile Computing",
+    "Educational Technology"
+  ],
+  "tags": [
+    "wireless computing",
+    "mobile computing",
+    "komputasi bergerak",
+    "progressive web app",
+    "offline-first",
+    "service worker",
+    "sync queue",
+    "indexeddb",
+    "mobile ux",
+    "json-driven UI",
+    "zero dependency",
+    "no-build step",
+    "micro-framework",
+    "open courseware",
+    "educational technology",
+    "Universitas IPWIJA",
+    "Indonesia"
+  ],
+  "references": [
+    "Stallings, W. (2017). Wireless Communications & Networks. Pearson.",
+    "Saha, D., & Mukherjee, A. (2013). Mobile Computing. McGraw-Hill.",
+    "Sismadi, W. (2024). Pengembangan Aplikasi Web Modern dengan DonatJS. P4I. ISBN 978-623-848-897-1.",
+    "Sismadi, W. (2024). Optimasi Penggunaan SVG dalam Web Development. P4I. ISBN 978-623-876-765-6.",
+    "Sismadi, W. (2026). Arsitektur Piawai Mengajar (Manuscript, 9 chapters). Universitas Ahmad Dahlan."
+  ],
+  "related_materials": [
+    {
+      "title": "DonatJS LMS — Live Deployment",
+      "url": "https://donat.id",
+      "relation": "IsDocumentedBy",
+      "identifier_type": "URL"
+    },
+    {
+      "title": "Source Repository",
+      "url": "https://github.com/sismadi/ocw-kb",
+      "relation": "IsSupplementTo",
+      "identifier_type": "URL"
+    },
+    {
+      "title": "DonatJS Core CDN",
+      "url": "https://donatjs.github.io/core",
+      "relation": "IsRequiredBy",
+      "identifier_type": "URL"
+    },
+    {
+      "title": "HKI Copyright — EC00202414144",
+      "url": "https://pdki-indonesia.dgip.go.id",
+      "relation": "IsIdenticalTo",
+      "identifier_type": "URL"
+    }
+  ],
+  "custom_fields": {
+    "Software programming language": "JavaScript (ES6+)",
+    "Development Status": "Active",
+    "Operating System": "Browser (Any OS)"
+  }
+}

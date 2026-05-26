@@ -1,0 +1,91 @@
+{
+  "title": "OCW-KB: Open Courseware for Wireless & Mobile Computing",
+  "type": "software",
+  "publication_date": "2026-05-26",
+  "abstract": "Open courseware platform for the Komputasi Bergerak (Wireless & Mobile Computing) course at Universitas IPWIJA, Jakarta. The platform delivers 16 structured modules covering the full mobile computing curriculum: wireless vs mobile computing fundamentals, mobility theory (handover & location management), IEEE wireless standards (WPAN/WLAN/WMAN/WWAN), Android OS architecture (process hierarchy, LMK, IPC & Intents), application strategy comparison (Native vs Hybrid vs PWA), Progressive Web App development (Service Worker, Cache Strategies, manifest.json), mobile database and Offline-First architecture (SQLite, IndexedDB, Sync Queue, conflict resolution), and Mobile UX design (Thumb Zone, Touch Target 44px, Skeleton Screen, Bottom Navigation). The final project is Smart Mobile Task & Sync — a fully installable, offline-capable PWA with auto-sync on reconnection. Built on DonatJS, a zero-dependency, no-build-step, JSON-driven micro-framework. Lighthouse audit metrics: Performance 98, Accessibility 92, Best Practices 100, SEO 90. HKI Copyright: EC00202414144. Patent: S00202503129 (DJKI Indonesia).",
+  "authors": [
+    {
+      "first_name": "Wawan",
+      "last_name": "Sismadi",
+      "orcid": "0009-0007-2685-5663",
+      "institution": "Universitas IPWIJA",
+      "department": "Teknik Informatika",
+      "country": "Indonesia"
+    }
+  ],
+  "license": "MIT",
+  "language": "Indonesian",
+  "doi": "10.5281/figshare.XXXXXXXX",
+  "repository_url": "https://github.com/sismadi/ocw-kb",
+  "project_url": "https://sismadi.github.io/ocw-kb",
+  "version": "1.0.0",
+  "keywords": [
+    "wireless computing",
+    "mobile computing",
+    "komputasi bergerak",
+    "progressive web app",
+    "PWA",
+    "offline-first",
+    "service worker",
+    "sync queue",
+    "IndexedDB",
+    "mobile UX",
+    "open courseware",
+    "educational technology",
+    "DonatJS",
+    "Universitas IPWIJA",
+    "Indonesia"
+  ],
+  "research_areas": [
+    "Computer Science",
+    "Mobile Computing",
+    "Wireless Networks",
+    "Software Engineering",
+    "Educational Technology"
+  ],
+  "references": [
+    {
+      "citation": "Stallings, W. (2017). Wireless Communications & Networks. Pearson.",
+      "type": "book"
+    },
+    {
+      "citation": "Saha, D., & Mukherjee, A. (2013). Mobile Computing. McGraw-Hill.",
+      "type": "book"
+    },
+    {
+      "citation": "Sismadi, W. (2024). Pengembangan Aplikasi Web Modern dengan DonatJS. P4I. ISBN 978-623-848-897-1.",
+      "type": "book"
+    },
+    {
+      "citation": "Sismadi, W. (2024). Optimasi Penggunaan SVG dalam Web Development. P4I. ISBN 978-623-876-765-6.",
+      "type": "book"
+    },
+    {
+      "citation": "Sismadi, W. (2024). Analisis Mendalam: Batasan Penggunaan AI dalam Pendidikan. P4I. ISBN 978-634-726-057-4.",
+      "type": "book"
+    },
+    {
+      "citation": "Sismadi, W. (2026). Arsitektur Piawai Mengajar (Manuscript, 9 chapters). Universitas Ahmad Dahlan.",
+      "type": "manuscript"
+    }
+  ],
+  "related_links": [
+    {
+      "label": "Live Deployment — DonatJS LMS",
+      "url": "https://sismadi.github.io/ocw-kb"
+    },
+    {
+      "label": "Source Repository — GitHub",
+      "url": "https://github.com/sismadi/ocw-kb"
+    },
+    {
+      "label": "DonatJS Core CDN",
+      "url": "https://donatjs.github.io/core"
+    },
+    {
+      "label": "HKI Copyright — EC00202414144 (DJKI Indonesia)",
+      "url": "https://pdki-indonesia.dgip.go.id"
+    }
+  ],
+  "notes": "ResearchGate does not have a native JSON deposit API. Use this file as a reference template when filling the manual upload form at https://www.researchgate.net/publication/new. Paste the abstract, keywords, and references directly. Upload the source ZIP and set the research type to 'Software'."
+}
